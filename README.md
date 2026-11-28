@@ -17,12 +17,12 @@
 <details>
   <summary>𝔥𝔬𝔪𝔦𝔢</summary>
   <br>
-  <a href="https://github.com/5orrows">chudlim</a> &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/mirsuverliwh">si</a> &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/r3dhawk">haw</a> &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/pawnresearch">pawn</a> &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/vanilsotae">soba</a> &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/wayneLe2004">nam</a>
+  <a href="https://github.com/5orrows">𝖈𝖍𝖚𝖉𝖑𝖎𝖒</a> &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/mirsuverliwh">𝖘𝖎</a> &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/r3dhawk">𝖍𝖆𝖜</a> &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/pawnresearch">𝖕𝖆𝖜𝖓</a> &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/vanilsotae">𝖘𝖔𝖇𝖆</a> &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/wayneLe2004">𝖓𝖆𝖒</a>
 </details>
 </div>
 
