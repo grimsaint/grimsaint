@@ -12,13 +12,20 @@
   <img src="./IMG_20261113_104028.jpg" width="600">
 </p>
 
+
 <div align="center">
 <details>
-  <summary>dawg</summary>
+  <summary>𝔥𝔬𝔪𝔦𝔢</summary>
   <br>
-  @5orrows &nbsp;&nbsp;&nbsp; @mirsuverliwh &nbsp;&nbsp;&nbsp; @r3dhawk &nbsp;&nbsp;&nbsp; @pawnresearch &nbsp;&nbsp;&nbsp; @vanilsotae &nbsp;&nbsp;&nbsp; @wayneLe2004
+  <a href="https://github.com/5orrows">chudlim</a> &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/mirsuverliwh">si</a> &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/r3dhawk">haw</a> &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/pawnresearch">pawn</a> &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/vanilsotae">soba</a> &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/wayneLe2004">nam</a>
 </details>
 </div>
+
 
 
 <br><br><br><br><br><br><br><br><br><br>
