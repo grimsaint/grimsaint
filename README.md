@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="./IMG_20261113_104028.jpg" width="600">
+  <img src="./389f542d2f5c148308283f1ff0421a47.gif" width="600">
 </p>
 
 
