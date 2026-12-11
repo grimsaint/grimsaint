@@ -1,9 +1,7 @@
 
 
 <p align="center">
-  <a href="https://guns.lol/grimsaint">𝖌𝖚𝖓𝖘</a>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://nom.atabook.org/">𝖆𝖙𝖆</a>
+   <a href="https://nom.atabook.org/">𝖆𝖙𝖆</a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://en.pronouns.page/@grimsaint">𝖕𝖗𝖓𝖘</a>
 </p>
