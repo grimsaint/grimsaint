@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="./402b9da446851a1baa43550c4ba0fe3b.gif" width="400">
+  <img src="./402b9da446851a1baa43550c4ba0fe3b.gif" width="200">
 </p>
 
 
