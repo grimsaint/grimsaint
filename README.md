@@ -7,13 +7,13 @@
 </p>
 
 <p align="center">
-  <img src="./IMG_20261113_104028.jpg" width="200">
+  <img src="./IMG_20261113_104028.jpg" width="600">
 </p>
 
 
 <div align="center">
 <details>
-  <summary>homie</summary>
+  <summary>comf</summary>
   <br>
   <a href="https://github.com/5orrows">chudlim</a> &nbsp;&nbsp;&nbsp;
   <a href="https://github.com/mirsuverliwh">si</a> &nbsp;&nbsp;&nbsp;
