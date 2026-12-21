@@ -15,12 +15,12 @@
 <details>
   <summary>comf</summary>
   <br>
-  <a href="https://github.com/5orrows">chudlim</a> &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/mirsuverliwh">si</a> &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/r3dhawk">haw</a> &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/pawnresearch">pawn</a> &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/vanilsotae">soba</a> &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/wayneLe2004">wayne</a>
+  <a href="https://github.com/5orrows">5orrows</a> &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/mirsuverliwh">mirsuverliwh</a> &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/r3dhawk">r3dhawk</a> &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/pawnresearch">pawnresearch</a> &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/vanilsotae">vanilsotae</a> &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/wayneLe2004">wayneLe2004</a>
 </details>
 </div>
 
