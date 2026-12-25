@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="./Screenshot_2026-12-25-20-22-24-906_town.pony.game-edit.jpg" width="600">
+</p>
+
+im crying lol
 
 
 <p align="center">
