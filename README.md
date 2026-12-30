@@ -6,8 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="./IMG_20261230_134707.jpg"width="600">
-</p>
+  <img src="./IMG_20261230_134707.png"width="600"></p>
 
 
 <div align="center">
